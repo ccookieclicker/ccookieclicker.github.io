@@ -1,0 +1,15 @@
+/* Only local, useful controls appear above the original game. */
+#topBar { visibility: visible !important; z-index: 100; }
+#topBar h1 { float: left; margin: 0; padding: 8px 12px; font: bold 14px/16px Georgia, serif; color: #fff; white-space: nowrap; }
+#topBar h1 span { color: #d5b47c; font: normal 12px/16px Tahoma, sans-serif; margin-left: 5px; }
+#topBar .local-controls { float: right; padding: 0 6px; border: 0; box-shadow: none; }
+#topBar button { border: 0; border-left: 1px solid #444; background: transparent; color: #eee; font: 12px/32px Tahoma, sans-serif; padding: 0 12px; cursor: pointer; }
+#topBar button:hover { background: rgba(255,255,255,.12); color: #fff; }
+#topBar button:focus-visible { outline: 2px solid #e5bf7f; outline-offset: -3px; }
+#topBar button[hidden] { display: none; }
+#game { top: 32px !important; }
+#bigCookie { touch-action: manipulation; }
+#bigCookie:focus-visible { outline: 3px solid #e5bf7f; outline-offset: 8px; border-radius: 50%; }
+#heralds, #httpsSwitch, #checkForUpdate { display: none !important; }
+.javascript-required { position: fixed; inset: 0; padding: 32px; background: #172c37; color: white; font: 18px/1.7 Georgia, serif; z-index: 9999999999; }
+@media (prefers-reduced-motion: reduce) { .spinnyBig, .spinnySmall { animation: none; } }
