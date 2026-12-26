@@ -1,0 +1,17 @@
+Cookie Clicker — original code and graphics copyright Orteil.
+
+Original HTML notice from the source snapshot:
+Code and graphics copyright Orteil, 2013-2024
+Feel free to alter this code to your liking, but please do not re-host it,
+do not profit from it and do not present it as your own.
+
+The original source-code attribution comments have been retained. This
+package does not claim authorship of the original game, grant new rights
+to it, or replace permission obtained separately by the site operator.
+The requester stated that they have permission to publish the original.
+
+Packaging changes: local-only resource loading, removal of advertising,
+analytics, promotional UI, external navigation and automatic third-party
+mods; same-origin iframe launch; SEO metadata and deployment instructions.
+
+Merriweather font: see game/external/OFL.txt for the included font license.
